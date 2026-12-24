@@ -3,28 +3,31 @@ import { Carousel } from "./Carousel";
 import { Reveal, SpotlightCard } from "./motion";
 import { BookshawMock, KipsaMock } from "./ProductMocks";
 
-// OPEN ITEM (docs/brief.md): both products are under development. Add a "Live" chip back when each launches.
+// OPEN ITEM (docs/brief.md): Bookshaw is under development. Set `live` when it launches.
 const apps = [
   {
     name: "Kipsa",
-    tagline: "Receipts and bills, safe and easy to find.",
+    live: "Live on Android and the web",
+    tagline: "A private record of the money you pay and receive.",
     problem:
-      "Receipts and bills end up in a drawer, a chat or your phone gallery. Finding one later is hard. Deleting it for good is harder. And anyone who opens your phone can see them.",
-    fix: "Kipsa keeps all your receipts, bills and payments in one place. Find any of them in seconds, and delete them for good when you want. Everything is locked with your PIN before it leaves your phone, so only you can read it. Not even our team.",
+      "Who paid, how much, and what is still due? The answers are spread over chats, screenshots and memory. Finding one later is hard, and due dates slip by.",
+    fix: "Kipsa keeps every payment, with every person and shop, in one private record. It reminds you before a due date, and turns any payment into a proof you can share. Every entry is encrypted on your device, and Kipsa staff never see your records.",
     points: [
-      "End-to-end encrypted with your own PIN",
-      "Search in seconds, delete for good",
-      "A generous free plan",
+      "Encrypted on your device",
+      "Reminders before a due date",
+      "Proof links that open once",
     ],
     pointsLabel: "Why Kipsa",
     numbered: false,
     note: undefined,
     href: "https://kipsa.in",
     link: "Visit kipsa.in",
+    store: "https://play.google.com/store/apps/details?id=in.dataalchemist.kipsa",
     mock: <KipsaMock />,
   },
   {
     name: "Bookshaw",
+    live: undefined,
     tagline: "Every book for the class, in one click.",
     problem:
       "Only a few shops sell your school's books, so there are no discounts. Every new session, parents stand in long queues, and often go back because a book is out of stock.",
@@ -35,6 +38,7 @@ const apps = [
     note: "Run a bookshop? List your stock against school booklists and handle orders, dispatch and payouts in one place.",
     href: "https://bookshaw.in",
     link: "Visit bookshaw.in",
+    store: undefined,
     mock: <BookshawMock />,
   },
 ];
@@ -101,9 +105,16 @@ export function Products() {
                         <h3 className="font-serif text-[clamp(30px,3.4vw,40px)]/[1.05] font-normal">
                           {app.name}
                         </h3>
-                        <span className="inline-flex items-center gap-2 rounded-full border border-dashed border-chip-line px-3 py-0.5 text-[13px] font-medium text-muted">
-                          <span className="size-1.5 rounded-full bg-gold" aria-hidden="true" />
-                          Coming soon
+                        <span
+                          className={`inline-flex items-center gap-2 rounded-full border px-3 py-0.5 text-[13px] font-medium ${
+                            app.live ? "border-verdigris/25 bg-live text-verdigris" : "border-dashed border-chip-line text-muted"
+                          }`}
+                        >
+                          <span
+                            className={`size-1.5 rounded-full ${app.live ? "bg-verdigris" : "bg-gold"}`}
+                            aria-hidden="true"
+                          />
+                          {app.live ?? "Coming soon"}
                         </span>
                       </div>
                       <p className="text-[19px]/[1.35] font-medium text-balance">{app.tagline}</p>
@@ -153,6 +164,17 @@ export function Products() {
                           ↗
                         </span>
                       </a>
+                      {app.store && (
+                        <a
+                          href={app.store}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-11 items-center rounded-full border border-line bg-surface px-5 font-medium text-ink no-underline transition hover:border-verdigris hover:text-verdigris"
+                        >
+                          Get it on Google Play
+                          <span className="sr-only">(opens in a new tab)</span>
+                        </a>
+                      )}
                       {app.note && <p className="min-w-0 flex-1 basis-56 text-[13px] text-muted">{app.note}</p>}
                     </div>
                   </div>

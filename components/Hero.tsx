@@ -42,7 +42,7 @@ export function Hero() {
                 <span className="relative inline-flex size-2 rounded-full bg-gold" />
               </span>
               <span className="text-shine-soft">
-                Coming soon: Bookshaw and Kipsa
+                Kipsa is live. Bookshaw is coming soon.
               </span>
               <span
                 aria-hidden="true"

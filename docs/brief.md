@@ -5,7 +5,7 @@ The business-profile site for Data Alchemist at `dataalchemist.in`. Decided with
 ## Positioning
 
 - Data Alchemist is a **product company** (no consulting or client work). The site presents the company, not one product.
-- The products section lists **Bookshaw** (https://bookshaw.in) and **Kipsa** (https://kipsa.in; added 2026-10-31). Both are under development: show "Coming soon", never "Live", until the operator says a product has launched. Each card leads with the problem it solves. Kipsa copy leads with end-to-end encryption and must not say it opens from WhatsApp. **Tijori is not mentioned.**
+- The products section lists **Bookshaw** (https://bookshaw.in) and **Kipsa** (https://kipsa.in; added 2026-10-31). Kipsa is live on Android and the web (2026-12-24). Bookshaw is under development: show "Coming soon", never "Live", until the operator says it has launched. Each card leads with the problem it solves. Kipsa copy follows kipsa.in: a private record of the money you pay and receive, encrypted on your device. Never say only the user can read it: Kipsa keeps a locked key backup for approved resets. It must not say it opens from WhatsApp. **Tijori is not mentioned.**
 - Copy (operator, 2026-10-31): simple English that most Indians read easily; short sentences; catchy where it helps. No invented numbers, customers or security claims.
 - Audience: parents, school bookshops, partners and future hires who hear the name and look it up.
 
