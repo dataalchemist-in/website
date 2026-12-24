@@ -55,9 +55,10 @@ These are placeholders until the operator confirms them (details in `docs/brief.
 - Privacy and terms (`app/privacy`, `app/terms`): plain-language pages for dataalchemist.in. An AI review against Indian law (DPDP Act 2023, SPDI Rules) was applied on 31 October 2026, then updated with the operator's answers. A qualified lawyer should still sign off.
   - Operator: Nitesh Singla, sole proprietor, New Delhi. No postal address or phone number is published anywhere, by choice.
   - Mail: hello@ and support@dataalchemist.in forward to a Gmail inbox. Emails are kept, not deleted; the pages say so and offer deletion on request. No reply-time promise.
-  - App links: the Kipsa and Bookshaw policies are not final, so `appPolicies` in `components/LegalPage.tsx` is empty. Add each app before it launches.
+  - App links: `appPolicies` in `components/LegalPage.tsx` lists Kipsa. Add Bookshaw before it launches.
   - Cloudflare: confirm Web Analytics is off for dataalchemist.in (the page says there is no analytics) and decide on Bot Fight Mode (the page mentions its security cookie).
 - Page copy: the operator plans to revise the text; the current copy is accepted for launch.
-- Bookshaw and Kipsa are under development and shown as "Coming soon". Switch a card to "Live" when that product launches (`components/Products.tsx`).
+- Kipsa is live. Bookshaw is under development and shown as "Coming soon": set `live` on its card when it launches (`components/Products.tsx`).
+- `public/og.png` still says "Coming soon: Bookshaw and Kipsa". Update `design/og/og-image.svg` and render it again.
 - Bookshaw facts: confirm the parent flow and the bookshop line (`components/Products.tsx`).
 - Trademark: none registered. The operator will apply for Bookshaw and Kipsa once they have traction, and will not register Data Alchemist. The site makes no trademark claims.

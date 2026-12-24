@@ -20,7 +20,8 @@ export function Contact() {
         <div className="flex min-w-0 flex-col gap-5">
           <h2 className="font-serif text-section font-normal">A small team in New Delhi.</h2>
           <p className="max-w-[32em] text-on-dark-muted">
-            We build and run our apps ourselves. Write to us about our apps, a partnership or a
+            Data Alchemist was founded in September 2026 by Nitesh Singla in New Delhi. We build and
+            run Kipsa and Bookshaw ourselves. Write to us about our apps, a partnership or a
             job.
           </p>
         </div>

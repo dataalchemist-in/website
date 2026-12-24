@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 // OPEN ITEM (README.md): have this reviewed before relying on it as a legal document.
 export default function Terms() {
   return (
-    <LegalPage title="Terms" updated="31 October 2026">
+    <LegalPage title="Terms" updated="24 December 2026">
       <p>
         Data Alchemist is the trading name of Nitesh Singla, a sole proprietor based in New Delhi,
         India. These terms apply when you use dataalchemist.in. By using this website, you agree to them.

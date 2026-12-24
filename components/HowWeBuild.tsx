@@ -15,7 +15,7 @@ const rules = [
   },
   {
     title: "Your data is yours",
-    body: "We collect only what the app needs. Your private records are end-to-end encrypted, so only you can read them.",
+    body: "We collect only what the app needs. Your Kipsa records are encrypted on your device, and our staff never see them.",
     visual: <PrivateVisual />,
   },
   {

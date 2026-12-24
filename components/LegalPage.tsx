@@ -5,8 +5,8 @@ import { MotionRoot } from "./motion";
 
 // Every app publishes its own privacy policy and terms at <site>/privacy and <site>/terms.
 // Add an app here once its policies are final, and both legal pages link to it.
-// OPEN ITEM (README.md): add Kipsa (https://kipsa.in) and Bookshaw (https://bookshaw.in) before they launch.
-export const appPolicies: { name: string; site: string }[] = [];
+// OPEN ITEM (README.md): add Bookshaw (https://bookshaw.in) before it launches.
+export const appPolicies: { name: string; site: string }[] = [{ name: "Kipsa", site: "https://kipsa.in" }];
 
 /** A list of each app's own policy page, for the privacy and terms pages. */
 export function AppPolicyLinks({ path, label }: { path: "/privacy" | "/terms"; label: string }) {
