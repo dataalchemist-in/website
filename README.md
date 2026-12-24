@@ -58,7 +58,6 @@ These are placeholders until the operator confirms them (details in `docs/brief.
   - App links: `appPolicies` in `components/LegalPage.tsx` lists Kipsa. Add Bookshaw before it launches.
   - Cloudflare: confirm Web Analytics is off for dataalchemist.in (the page says there is no analytics) and decide on Bot Fight Mode (the page mentions its security cookie).
 - Page copy: the operator plans to revise the text; the current copy is accepted for launch.
-- Kipsa is live. Bookshaw is under development and shown as "Coming soon": set `live` on its card when it launches (`components/Products.tsx`).
-- `public/og.png` still says "Coming soon: Bookshaw and Kipsa". Update `design/og/og-image.svg` and render it again.
+- Kipsa is live. Bookshaw is under development and shown as "Coming soon": set `live` on its card when it launches (`components/Products.tsx`), and update the hero banner and the social image.
 - Bookshaw facts: confirm the parent flow and the bookshop line (`components/Products.tsx`).
 - Trademark: none registered. The operator will apply for Bookshaw and Kipsa once they have traction, and will not register Data Alchemist. The site makes no trademark claims.
